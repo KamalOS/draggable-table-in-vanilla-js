@@ -1,0 +1,161 @@
+body {
+    font-family: sans-serif;
+    display: grid;
+    place-content: center;
+}
+
+/* Table styles */
+
+table {
+    border-spacing: 0;
+    letter-spacing: 1px;
+    font-size: .8rem;
+    width: 80vw;
+    -webkit-box-shadow: 0px 0px 10px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 0px 10px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media screen and (min-width: 70em) {
+    table {
+        width: 60vw;
+    }
+}
+
+td,
+th,
+tfoot td {
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+th {
+    border-top: 1px solid rgb(190, 190, 190);
+    border-bottom: 1px solid rgb(190, 190, 190);
+}
+
+th,
+.tr-outputs *:nth-child(1) {
+    font-size: .8rem;
+    background-color: rgb(235, 235, 235);
+}
+
+.tr-outputs td {
+    border-bottom: 1px solid rgb(190, 190, 190);
+}
+
+td {
+    text-align: center;
+}
+
+tbody tr td {
+    border: none;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: rgb(250, 250, 250);
+}
+
+tbody tr:nth-child(odd) td,
+.tr-outputs {
+    background-color: rgb(245, 245, 245);
+}
+
+caption {
+    padding: 10px;
+}
+
+table thead tr:nth-child(2) {
+    position: sticky;
+    top: 0;
+}
+table tfoot {
+    position: sticky;
+    bottom: 0;
+}
+
+tbody td {
+    height: 10px;
+}
+
+/* Buttons styles */
+
+tr td {
+    padding: 0;
+    margin: 0;
+    min-width: fit-content;
+    height: 3rem;
+}
+
+tr td:has(a) {
+    min-width: 3rem;
+}
+
+.button {
+    display: inline-block;
+    width: 100%;
+    line-height: 3rem;
+    text-decoration: none;
+    color: inherit;
+    height: 100%;
+}
+
+.button.add:hover {
+    background-color: rgba(0, 200, 0);
+    color: #fff;
+}
+
+.button.delete {
+    background-color: rgb(255, 108, 108);
+}
+.button.delete:hover {
+    background-color: rgba(255, 0, 0);
+    color: #fff;
+}
+
+.button.edit {
+    background-color: rgba(255, 255, 0);
+}
+.button.edit:hover {
+    background-color: rgb(138, 138, 0);
+    color: #fff;
+}
+
+/* Inputs styles */
+
+.tr-inputs input {
+    width: 90%;
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+.tr-inputs input:where(:hover, :focus) {
+    outline: none;
+    border: none;
+}
+
+.tr-inputs.edit {
+    background-color: rgba(255, 255, 0);
+}
+
+.tr-inputs {
+    background-color: rgb(144, 238, 144);
+}
+
+
+.tr-inputs div {
+    height: 100%;
+    padding: 0 1em;
+}
+.tr-inputs input {
+    height: 100%;
+    width: 100%;
+}
+.tr-inputs input::placeholder {
+    text-align: center;
+}
+
+.tr-outputs input {
+    width: 7%;
+    text-align: left;
+}

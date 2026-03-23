@@ -1,0 +1,19 @@
+table {
+    user-select: none;
+
+    tr {
+        &.outer {
+            position: absolute;
+            width: 100%;
+            cursor: grabbing;
+            z-index: 9999;
+        }
+        
+        &.inner {
+            td:not(:has(a)) {
+                background-color: #f1c40f !important;
+                color: #ffe683 !important;
+            }
+        }
+    }
+}
